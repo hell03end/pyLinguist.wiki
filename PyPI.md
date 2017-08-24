@@ -6,3 +6,5 @@
 * Move `.pypirc` to your home dir, not in `/` or project dir.
 
 for testing: https://test.pypi.org/legacy/
+
+for pretty icon: https://badge.fury.io/for/py/
