@@ -8,6 +8,9 @@ Include:
 ### Installation
 `pip install pyLinguist`
 
+[Old version of package](https://pypi.org/project/pyYandexLinguistics/)
+`pip install pyYandexLinguistics`
+
 Or from sources:
 ```bash
 git clone https://github.com/hell03end/pyLinguist.git
@@ -16,3 +19,4 @@ python3 tests/__init__.py  # to check all work correct
 ```
 
 ### [Examples](https://github.com/hell03end/pyLinguist/wiki/Examples)
+
