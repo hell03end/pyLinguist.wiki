@@ -1,22 +1,40 @@
+## Translator
 ```python
-from pyYandexLinguistics import Translator, Dictionary, Predictor
+from pyYandexLinguistics import Translator
 import os
+
 
 t = Translator(os.environ.get("KEY_FOR_TRANSLATOR_API"))
 t.ok  # check api key is correct
 # True
-t.translate("Hello", 'es')
+t.translate("Hello", 'es')  # get simple translation
 # {'lang': 'en-es', 'detected': {'lang': 'en'}, 'text': ['Hola']}
 
-d = Dictionary(os.environ.get("KEY_FOR_DICTIONARY_API"))
-d.ok
+```
+
+## Vocabulary
+```python
+from pyYandexLinguistics import Vocabulary
+import os
+
+
+v = Vocabulary(os.environ.get("KEY_FOR_DICTIONARY_API"))
+v.ok
 # True
-d.lookup("Hello", 'en-es')
+v.lookup("Hello", 'en-es')
 # {'def': [{'ts': '\u02c8he\u02c8l\u0259\u028a', 'tr': [{'pos': 'verb', 'text': 'saludar', 'mean': [{'text': 'greeting'}]}], 'pos': 'noun', 'text': 'hello'}]}
+
+```
+
+## Predictor
+```python
+from pyYandexLinguistics import Predictor
+import os
 
 p = Predictor(os.environ.get("KEY_FOR_PREDICTOR_API"))
 p.ok
 # True
 p.complete("en", "pyth", limit=5)
 # {'pos': -4, 'text': ['python'], 'endOfWord': False}
+
 ```
