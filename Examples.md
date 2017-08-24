@@ -1,6 +1,6 @@
 ## Translator
 ```python
-from pyYandexLinguistics import Translator
+from pyLinguist import Translator
 import os
 
 
@@ -14,7 +14,7 @@ t.translate("Hello", 'es')  # get simple translation
 
 ## Vocabulary
 ```python
-from pyYandexLinguistics import Vocabulary
+from pyLinguist import Vocabulary
 import os
 
 
@@ -28,7 +28,7 @@ v.lookup("Hello", 'en-es')
 
 ## Predictor
 ```python
-from pyYandexLinguistics import Predictor
+from pyLinguist import Predictor
 import os
 
 p = Predictor(os.environ.get("KEY_FOR_PREDICTOR_API"))
