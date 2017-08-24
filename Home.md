@@ -6,13 +6,13 @@ Include:
 * [Yandex Predictor API](https://tech.yandex.ru/predictor/)
 
 ### Installation
-`pip install pyYandexTranslate`
+`pip install pyLinguist`
 
 Or from sources:
 ```bash
-git clone https://github.com/hell03end/pyYandexLinguistics.git
-cd pyYandexLinguistics
+git clone https://github.com/hell03end/pyLinguist.git
+cd pyLinguist
 python3 tests/__init__.py  # to check all work correct
 ```
 
-### [Examples](https://github.com/hell03end/pyYandexLinguistics/wiki/Examples)
+### [Examples](https://github.com/hell03end/pyLinguist/wiki/Examples)
