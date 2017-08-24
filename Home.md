@@ -1,2 +1,18 @@
 # Yandex Linguistics Tools for Python
 
+Include:
+* [Yandex Translate API](https://tech.yandex.com/translate/)
+* [Yandex Dictionary API](https://tech.yandex.com/dictionary/)
+* [Yandex Predictor API](https://tech.yandex.ru/predictor/)
+
+### Installation
+`pip install pyYandexTranslate`
+
+Or from sources:
+```bash
+git clone https://github.com/hell03end/pyYandexLinguistics.git
+cd pyYandexLinguistics
+python3 tests/__init__.py  # to check all work correct
+```
+
+### [Examples](https://github.com/hell03end/pyYandexLinguistics/wiki/Examples)
