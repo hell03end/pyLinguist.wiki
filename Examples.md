@@ -38,3 +38,14 @@ p.complete("en", "pyth", limit=5)
 # {'pos': -4, 'text': ['python'], 'endOfWord': False}
 
 ```
+
+## Speller
+```python
+from pyLinguist import Speller
+
+s = Speller()
+s.ok
+# True
+s.check_text("hella")
+# [{'code': 1, 'pos': 0, 'row': 0, 'col': 0, 'len': 5, 'word': 'hella', 's': ['hello']}]
+```
